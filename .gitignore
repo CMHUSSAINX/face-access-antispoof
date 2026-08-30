@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large model files (users download this via download_model.py)
+*.dat
+*.dat.bz2
+shape_predictor_68_face_landmarks.dat
+
+# Encodings cache and user registered faces
+known_faces/*.jpg
+known_faces/*.jpeg
+known_faces/*.png
+known_faces/*.webp
+known_faces/*.pkl
+!known_faces/.gitkeep
+
+# Logs
+logs/*.csv
+!logs/.gitkeep
+
+# Environments & IDE
+.venv/
+env/
+venv/
+.vscode/
+.idea/
